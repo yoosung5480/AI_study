@@ -14,11 +14,7 @@
 | 08 | [Scaling Managed Agents with Stable Interfaces](https://www.anthropic.com/research/managed-agents) | 2026.04.08 | Anthropic [anthropic.com](https://www.anthropic.com/research/managed-agents?utm_source=chatgpt.com) | Agent Runtime 및 인프라 |
 | 09 | [Introducing the Agents API](https://openai.com/index/introducing-the-agents-api/) | 2026.09.10 | OpenAI [OpenAI](https://openai.com/index/introducing-the-agents-api/?utm_source=chatgpt.com) | 상용 에이전트 플랫폼 구조 |
 
-※ 모두 기업에서 직접 공개한 기술 문서이며, 동료 심사를 거친 학술 논문과는 구분해야 해.
-
 ## 2. 학습 단계 및 중요도
-
-네가 직접 Agent Harness를 개발하고 TSB 업무에 적용한다는 목표를 기준으로 선정했어.
 
 | 단계 | 학습 영역 | 해당 자료 | 중요도 |
 |---|---|---|---|
